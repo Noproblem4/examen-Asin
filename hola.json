@@ -1,0 +1,26 @@
+[
+  {
+    "question": "1. ¿Qué es crosstalk?",
+    "options": [
+      { "text": "Interferencia entre pares adyacentes", "correct": true },
+      { "text": "Reverberación de la señal en el cable", "correct": false },
+      { "text": "Pérdida de potencia por distancia", "correct": false }
+    ],
+    "explanation": "Crosstalk es la interferencia electromagnética entre pares adyacentes.",
+    "multi": 1
+  },
+  {
+    "question": "2. ¿Qué ventajas tiene la fibra óptica? (Elija dos)",
+    "options": [
+      { "text": "Mayor ancho de banda", "correct": true },
+      { "text": "Más fácil de terminar", "correct": false },
+      { "text": "Mayor alcance", "correct": true },
+      { "text": "Menor costo de instalación", "correct": false }
+    ],
+    "explanation": "Fibra: mayor ancho de banda y alcance; inmune a EMI/RFI.",
+    "multi": 2,
+    "images": [
+      { "src": "/images/fiber-diagram.png", "alt": "Diagrama de fibra" }
+    ]
+  }
+]

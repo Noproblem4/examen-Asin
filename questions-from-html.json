@@ -1,0 +1,1610 @@
+[
+  {
+    "question": "1. Una PC puede tener acceso a los dispositivos en la misma red, pero no puede tener acceso a los\n            dispositivos en otras redes. ¿Cuál es la causa probable de este problema?",
+    "options": [
+      {
+        "text": "La PC tiene una máscara de subred incorrecta.",
+        "correct": false
+      },
+      {
+        "text": "La dirección de gateway predeterminado de la PC no es válida.",
+        "correct": true
+      },
+      {
+        "text": "El cable no está conectado correctamente a la NIC.",
+        "correct": false
+      },
+      {
+        "text": "La dirección IP de la PC no es válida.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El gateway predeterminado es la dirección del dispositivo que usa un host para acceder a Internet o a otra red. Si falta el gateway predeterminado o este es incorrecto, el host no se puede comunicar fuera de la red local. El cable de red y las demás partes de la configuración IP funcionan, ya que el host puede tener acceso a los otros hosts de la red local.",
+    "images": []
+  },
+  {
+    "question": "2. ¿Cuál de estas afirmaciones describe una característica del Protocolo IP?",
+    "options": [
+      {
+        "text": "La encapsulación IP se modifica en función de los medios de red.",
+        "correct": false
+      },
+      {
+        "text": "IP utiliza protocolos de capa 2 para el control de errores de transmisión.",
+        "correct": false
+      },
+      {
+        "text": "Las direcciones MAC se utilizan durante la encapsulación de paquetes IP.",
+        "correct": false
+      },
+      {
+        "text": "IP utiliza los servicios de capa superior para manejar situaciones de paquetes\n            faltantes o fuera de orden.",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El protocolo IP es un protocolo sin conexión, considerado poco fiable en términos de entrega extremo a extremo. No proporciona control de errores en los casos en que los paquetes de recepción están fuera de orden o en los casos de paquetes faltantes. Se basa en servicios de capa superior, como TCP, para resolver estos problemas.",
+    "images": []
+  },
+  {
+    "question": "3. ¿Por qué no se necesita NAT en IPv6?",
+    "options": [
+      {
+        "text": "Cualquier host o usuario puede obtener una dirección de red IPv6 pública porque la\n            cantidad de direcciones IPv6 disponibles es extremadamente grande.",
+        "correct": true
+      },
+      {
+        "text": "Se solucionan los problemas de conectividad de extremo a extremo causados por NAT debido a que el número de\n            rutas aumenta con la cantidad de nodos conectados a Internet.",
+        "correct": false
+      },
+      {
+        "text": "Dado que IPv6 cuenta con seguridad integrada, no hay necesidad de ocultar las direcciones IPv6 de las redes\n            internas.",
+        "correct": false
+      },
+      {
+        "text": "Se solucionan los problemas producidos por aplicaciones NAT debido a que el encabezado de IPv6 mejora el\n            manejo de los paquetes por parte de los routers intermediarios.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: La gran cantidad de direcciones IPv6 públicas elimina la necesidad de NAT. Tanto los sitios de las empresas más grandes como los de unidades domésticas pueden obtener direcciones de red IPv6 públicas. Esto evita algunos de los problemas de aplicaciones debidos a NAT que afectan a las aplicaciones que requieren conectividad de extremo a extremo.",
+    "images": []
+  },
+  {
+    "question": "4. ¿Cuál de estos parámetros utiliza el router para elegir la ruta hacia el destino cuando existen varias\n            rutas disponibles?",
+    "options": [
+      {
+        "text": "El valor de métrica más alto que se asocia a la red de destino",
+        "correct": false
+      },
+      {
+        "text": "La dirección IP de gateway más baja para llegar a la red de destino",
+        "correct": false
+      },
+      {
+        "text": "La dirección IP de gateway más alta para llegar a la red de destino",
+        "correct": false
+      },
+      {
+        "text": "El valor de métrica más bajo que se asocia a la red de destino",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: Cuando un paquete llega a la interfaz del router, este examina el encabezado para determinar la red de destino. Si hay una ruta para la red de destino en la tabla de enrutamiento, el router reenvía el paquete utilizando esa información. Si hay dos o más rutas posibles hacia el mismo destino, se utiliza la métrica para decidir qué ruta aparece en la tabla de enrutamiento. Cuanto menor es la métrica, mejor es la ruta.",
+    "images": []
+  },
+  {
+    "question": "5. ¿Cuáles de los siguientes son dos servicios que proporciona la capa de red OSI? Elija dos\n            opciones.",
+    "options": [
+      {
+        "text": "Encapsulamiento de PDU de la capa de transporte",
+        "correct": true
+      },
+      {
+        "text": "Colocación de tramas en los medios",
+        "correct": false
+      },
+      {
+        "text": "Detección de colisiones",
+        "correct": false
+      },
+      {
+        "text": "Routing de paquetes hacia el destino",
+        "correct": true
+      },
+      {
+        "text": "Detección de errores",
+        "correct": false
+      }
+    ],
+    "multi": 2,
+    "explanation": "Explique: La capa de red OSI proporciona varios servicios que permiten la comunicación entre dispositivos: Direccionamiento Encapsulamiento Routing Desencapsulamiento La detección de errores, la colocación de datos en el medio y la detección de colisiones son funciones de la capa de enlace de datos.",
+    "images": []
+  },
+  {
+    "question": "6. ¿Cuál de las siguientes es una característica básica del protocolo IP?",
+    "options": [
+      {
+        "text": "Distribución completa segura",
+        "correct": false
+      },
+      {
+        "text": "Dependencia de los medios",
+        "correct": false
+      },
+      {
+        "text": "Sin conexión",
+        "correct": true
+      },
+      {
+        "text": "Segmentación de los datos de usuario",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El protocolo de Internet (IP) es un protocolo de capa de red que no requiere ningún intercambio inicial de información de control para establecer una conexión completa antes de reenviar los paquetes. Por lo tanto, IP es un protocolo sin conexión y no proporciona una distribución completa por sí mismo. IP es independiente de los medios. La segmentación de los datos de usuario es un servicio que se proporciona en la capa de transporte.",
+    "images": []
+  },
+  {
+    "question": "7. ¿Cuál es el campo de encabezado IPv4 que identifica el protocolo de capa superior transportado en el\n            paquete?",
+    "options": [
+      {
+        "text": "Servicios diferenciados",
+        "correct": false
+      },
+      {
+        "text": "Protocolo",
+        "correct": true
+      },
+      {
+        "text": "Identificación",
+        "correct": false
+      },
+      {
+        "text": "Versión",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El campo de protocolo del encabezado IP es el que identifica el protocolo de capa superior que se transporta en el paquete. El campo de versión identifica la versión de IP. El campo de servicios diferenciados se utiliza para establecer la prioridad del paquete. El campo de identificación se utiliza para reordenar los paquetes fragmentados.",
+    "images": []
+  },
+  {
+    "question": "9. ¿Qué información proporciona la prueba de loopback?",
+    "options": [
+      {
+        "text": "El cable Ethernet funciona correctamente.",
+        "correct": false
+      },
+      {
+        "text": "DHCP funciona correctamente.",
+        "correct": false
+      },
+      {
+        "text": "El dispositivo tiene conectividad de extremo a extremo.",
+        "correct": false
+      },
+      {
+        "text": "El dispositivo tiene la dirección IP correcta en la red.",
+        "correct": false
+      },
+      {
+        "text": "El stack de TCP/IP del dispositivo funciona correctamente.",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: Dado que la prueba de loopback envía paquetes de vuelta al dispositivo host, no proporciona información sobre la conectividad de red a otros hosts. La prueba de loopback verifica que la NIC del host, los controladores y el stack de TCP/IP funcionen.",
+    "images": []
+  },
+  {
+    "question": "10. ¿Cuál de estas afirmaciones describe la función del protocolo de resolución de direcciones?",
+    "options": [
+      {
+        "text": "El protocolo ARP se utiliza para descubrir la dirección IP de cualquier host en la red local.",
+        "correct": false
+      },
+      {
+        "text": "El protocolo ARP se utiliza para descubrir la dirección MAC de cualquier host en una red diferente.",
+        "correct": false
+      },
+      {
+        "text": "El protocolo ARP se utiliza para descubrir la dirección IP de cualquier host en una red diferente.",
+        "correct": false
+      },
+      {
+        "text": "El protocolo ARP se utiliza para descubrir la dirección MAC de cualquier host en la\n            red local.",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: Cuando una PC desea enviar datos por la red, siempre conoce la dirección IP del destino. Sin embargo, también necesita descubrir la dirección MAC del destino. ARP es el protocolo que se utiliza para descubrir la dirección MAC de un host que pertenece a la misma red.",
+    "images": []
+  },
+  {
+    "question": "11. ¿Qué dirección de destino se utiliza en un marco de solicitud ARP?",
+    "options": [
+      {
+        "text": "FFFF.FFFF.FFFF",
+        "correct": true
+      },
+      {
+        "text": "255.255.255.255",
+        "correct": false
+      },
+      {
+        "text": "la dirección física del host de destino",
+        "correct": false
+      },
+      {
+        "text": "0.0.0.0",
+        "correct": false
+      },
+      {
+        "text": "AAAA.AAAA.AAAA",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El propósito de una solicitud ARP es encontrar la dirección MAC del host de destino en una LAN Ethernet. El proceso ARP envía una difusión de Capa 2 a todos los dispositivos de la LAN Ethernet. La trama contiene la dirección IP del destino y la dirección MAC de difusión, FFFF.FF.FFFF. El host con la dirección IP que coincide con la dirección IP de la solicitud ARP responderá con un marco de unidifusión que incluye la dirección MAC del host. Por lo tanto, el host de envío original obtendrá el par de direcciones IP y MAC de destino para continuar el proceso de encapsulación para la transmisión de datos.",
+    "images": []
+  },
+  {
+    "question": "12. ¿Qué dos tipos de mensajes IPv6 se utilizan en lugar de ARP para la resolución de\n            direcciones?",
+    "options": [
+      {
+        "text": "Solicitud Echo",
+        "correct": false
+      },
+      {
+        "text": "Echo ICMP.",
+        "correct": false
+      },
+      {
+        "text": "Anycast",
+        "correct": false
+      },
+      {
+        "text": "Anuncio de vecino (NA)",
+        "correct": true
+      },
+      {
+        "text": "Solicitud de vecino (NS)",
+        "correct": true
+      },
+      {
+        "text": "Broadcast",
+        "correct": false
+      }
+    ],
+    "multi": 2,
+    "explanation": "Explique: IPv6 no utiliza ARP. En su lugar, la detección de vecinos usa mensajes de solicitud y anuncio de vecinos del ICMPv6.",
+    "images": []
+  },
+  {
+    "question": "13. ¿Cuál es el objetivo de un ataque de suplantación de ARP?",
+    "options": [
+      {
+        "text": "Abrumar a los hosts de la red con solicitudes ARP.",
+        "correct": false
+      },
+      {
+        "text": "Asociar direcciones IP con direcciones MAC incorrectas.",
+        "correct": true
+      },
+      {
+        "text": "Inundar la red con transmisiones de respuesta de ARP.",
+        "correct": false
+      },
+      {
+        "text": "Llenar las tablas de direcciones MAC del switch con direcciones falsas.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: En un ataque de suplantación de ARP, un host malicioso intercepta las solicitudes ARP y les responde de forma tal que los hosts de la red asignen una dirección IP a la dirección MAC del host malicioso.",
+    "images": []
+  },
+  {
+    "question": "14. Consulte la exhibición. La PC1 intenta conectarse a Servidor_de_archivos1 y envía una solicitud de\n            ARP para obtener una dirección MAC de destino. ¿Qué dirección MAC recibe la PC1 en la respuesta de\n            ARP?",
+    "options": [
+      {
+        "text": "La dirección MAC del S1",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC de la interfaz G0/0 del R1",
+        "correct": true
+      },
+      {
+        "text": "La dirección MAC del S2",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC de la interfaz G0/0 del R2",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC del Servidor_de_archivos1",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: La PC1 debe tener una dirección MAC para utilizarla como dirección de capa 2 de destino. La PC1 enviará una solicitud de ARP como difusión y R1 devolverá una respuesta de ARP con su dirección MAC de interfaz G0/0. La PC1, luego, puede reenviar el paquete a la dirección MAC del gateway predeterminado, R1.",
+    "images": [
+      {
+        "src": "https://examenredes.com/wp-content/uploads/2021/08/Modulos-8-10-Examen-de-comunicacion-entre-redes-Respuestas-24.jpg",
+        "alt": "Módulos 8 - 10 Examen de comunicación entre redes Respuestas 24"
+      }
+    ]
+  },
+  {
+    "question": "15. ¿Dónde se mantienen las asignaciones de direcciones IPv4 a direcciones Ethernet de capa 2 en una\n            computadora host?",
+    "options": [
+      {
+        "text": "Caché ARP",
+        "correct": true
+      },
+      {
+        "text": "Tabla de vecinos",
+        "correct": false
+      },
+      {
+        "text": "Tabla de direcciones MAC",
+        "correct": false
+      },
+      {
+        "text": "Tabla de routing",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: La caché ARP se usa para almacenar las direcciones IPv4 y las direcciones Ethernet físicas o MAC a las que se asignan las direcciones IPv4. Las asignaciones incorrectas de direcciones IP a direcciones MAC pueden provocar la pérdida de la conectividad de extremo a extremo.",
+    "images": []
+  },
+  {
+    "question": "16. ¿Qué información importante examina un dispositivo de capa 2 en el encabezado de la trama de Ethernet\n            para continuar con el reenvío de los datos?",
+    "options": [
+      {
+        "text": "Tipo de Ethernet",
+        "correct": false
+      },
+      {
+        "text": "Dirección IP de origen",
+        "correct": false
+      },
+      {
+        "text": "Dirección MAC de origen",
+        "correct": false
+      },
+      {
+        "text": "Dirección IP de destino",
+        "correct": false
+      },
+      {
+        "text": "Dirección MAC de destino",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El dispositivo de capa 2, como un switch, utiliza la dirección MAC de destino para determinar qué ruta (interfaz o puerto) se debe utilizar para enviar los datos hacia el dispositivo de destino.",
+    "images": []
+  },
+  {
+    "question": "21. ¿Cuáles de las siguientes son dos funciones de la NVRAM? Elija dos opciones.",
+    "options": [
+      {
+        "text": "Almacenar el archivo de configuración de inicio.",
+        "correct": true
+      },
+      {
+        "text": "Contener el archivo de configuración en ejecución.",
+        "correct": false
+      },
+      {
+        "text": "Almacenar la tabla de routing.",
+        "correct": false
+      },
+      {
+        "text": "Retener el contenido cuando se corta la energía.",
+        "correct": true
+      },
+      {
+        "text": "Almacenar la tabla ARP.",
+        "correct": false
+      }
+    ],
+    "multi": 2,
+    "explanation": "Explique: La NVRAM proporciona almacenamiento permanente en la memoria, por lo que el archivo de configuración de inicio se conserva aunque se corte la energía del router.",
+    "images": []
+  },
+  {
+    "question": "22. Un router arranca e ingresa al modo de configuración. ¿Por qué razón?",
+    "options": [
+      {
+        "text": "Cisco IOS no está en la memoria flash.",
+        "correct": false
+      },
+      {
+        "text": "El proceso POST ha detectado un error de hardware.",
+        "correct": false
+      },
+      {
+        "text": "Falta el archivo de configuración en NVRAM.",
+        "correct": true
+      },
+      {
+        "text": "La imagen del IOS está dañada.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: Si un router no puede localizar el archivo startup-config en NVRAM, entrará en modo de configuración para permitir que la configuración se introduzca desde el dispositivo de consola.",
+    "images": []
+  },
+  {
+    "question": "23. El comando de configuración global ip default-gateway 172.16.100.1 se aplica a un switch. ¿Cuál es el\n            efecto de este comando?",
+    "options": [
+      {
+        "text": "El switch puede comunicarse con otros hosts de la red 172.16.100.0.",
+        "correct": false
+      },
+      {
+        "text": "El switch está limitado a enviar y recibir tramas desde y hacia la puerta de enlace 172.16.100.1.",
+        "correct": false
+      },
+      {
+        "text": "El switch se puede administrar de forma remota desde un host en otra red.",
+        "correct": true
+      },
+      {
+        "text": "El switch tendrá una interfaz de administración con la dirección 172.16.100.1.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: Normalmente, una dirección de puerta de enlace predeterminada se configura en todos los dispositivos para permitirles comunicarse más allá de su red local. En un switch, esto se logra mediante el comando ip default-gateway ip address.",
+    "images": []
+  },
+  {
+    "question": "25. ¿Cuáles son los tres comandos que se utilizan para configurar el acceso seguro a un router mediante\n            una conexión a la interfaz de consola? Elija tres opciones.",
+    "options": [
+      {
+        "text": "login",
+        "correct": true
+      },
+      {
+        "text": "password cisco",
+        "correct": true
+      },
+      {
+        "text": "line vty 0 4",
+        "correct": false
+      },
+      {
+        "text": "line console 0",
+        "correct": true
+      },
+      {
+        "text": "interface fastethernet 0/0",
+        "correct": false
+      },
+      {
+        "text": "enable secret cisco",
+        "correct": false
+      }
+    ],
+    "multi": 3,
+    "explanation": "Explique: Los tres comandos que se necesitan para proteger con contraseña el puerto de consola son los siguientes: line console 0 password cisco login El comando interface fastethernet 0/0 se suele utilizar para acceder al modo de configuración que se utiliza para aplicar parámetros específicos, como la dirección IP, al puerto Fa0/0. El comando line vty 0 4 se utiliza para acceder al modo de configuración para Telnet. Los parámetros 0 y 4 especifican los puertos de 0 a 4 o un máximo de cinco conexiones Telnet simultáneas. El comando enable secret se utiliza para aplicar una contraseña utilizada en el router y acceder al modo privilegiado.",
+    "images": []
+  },
+  {
+    "question": "26. Consulte la ilustración. Considere la configuración de dirección IP que se muestra para la PC1. ¿Cuál\n            de las siguientes es una descripción de la dirección de gateway predeterminado?",
+    "options": [
+      {
+        "text": "Es la dirección IP de la interfaz del Router1 que conecta la compañía a Internet.",
+        "correct": false
+      },
+      {
+        "text": "Es la dirección IP del Switch1 que conecta la PC1 otros dispositivos en la misma LAN.",
+        "correct": false
+      },
+      {
+        "text": "Es la dirección IP de la interfaz del Router1 que conecta la LAN de la PC1 al\n            router1.",
+        "correct": true
+      },
+      {
+        "text": "Es la dirección IP del dispositivo de red ISP ubicado en la nube.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El gateway predeterminado se utiliza para enrutar paquetes destinados a redes remotas. La dirección IP del gateway predeterminado es la dirección del primer dispositivo de capa 3 (la interfaz del router) que se conecta a la misma red.",
+    "images": [
+      {
+        "src": "https://examenredes.com/wp-content/uploads/2021/08/Modulos-8-10-Examen-de-comunicacion-entre-redes-Respuestas-39.jpg",
+        "alt": ""
+      }
+    ]
+  },
+  {
+    "question": "27. ¿Cuál es el efecto de usar el comando Router# copy running-config startup-config en un\n            router?",
+    "options": [
+      {
+        "text": "El contenido de ROM cambiará.",
+        "correct": false
+      },
+      {
+        "text": "El contenido de NVRAM cambiará.",
+        "correct": true
+      },
+      {
+        "text": "El contenido de flash cambiará.",
+        "correct": false
+      },
+      {
+        "text": "El contenido de la RAM cambiará.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El comando copy running-config startup-config copia el archivo running-configuration de RAM en NVRAM y lo guarda como archivo startup-configuration. Dado que la NVRAM es memoria no volátil, podrá conservar los detalles de configuración cuando el router esté apagado.",
+    "images": []
+  },
+  {
+    "question": "28. ¿Qué sucede si se configura de forma incorrecta la dirección de gateway predeterminado en un\n            host?",
+    "options": [
+      {
+        "text": "El host no puede comunicarse con hosts en otras redes.",
+        "correct": true
+      },
+      {
+        "text": "El host no puede comunicarse con otros hosts en la red local.",
+        "correct": false
+      },
+      {
+        "text": "El switch no reenvía paquetes iniciados por el host.",
+        "correct": false
+      },
+      {
+        "text": "Un ping del host a 127.0.0.1 no se realizaría en forma correcta.",
+        "correct": false
+      },
+      {
+        "text": "El host debe utilizar el protocolo ARP para determinar la dirección de gateway predeterminado correcta.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: Cuando un host necesita enviar un mensaje a otro host ubicado en la misma red, puede reenviar el mensaje de forma directa. Sin embargo, cuando un host necesita enviar un mensaje a una red remota, debe utilizar el router, también conocido como “gateway predeterminado”. Esto se debe a que la dirección de la trama de enlace de datos del host remoto de destino no se puede utilizar directamente. En lugar de esto, se debe enviar el paquete IP al router (gateway predeterminado), y el router reenvía el paquete al destino. Por lo tanto, si el gateway predeterminado no se configura correctamente, el host puede comunicarse con otros hosts de la misma red, pero no con hosts de redes remotas.",
+    "images": []
+  },
+  {
+    "question": "29. ¿Cuáles de los siguientes son dos problemas de red potenciales que pueden surgir del funcionamiento\n            del protocolo ARP? (Elija dos).",
+    "options": [
+      {
+        "text": "En redes grandes que tienen un ancho de banda bajo, varios broadcasts de ARP pueden\n            causar retrasos en la comunicación de datos.",
+        "correct": true
+      },
+      {
+        "text": "Una gran cantidad de transmisiones de solicitud de ARP pueden provocar que la tabla de direcciones MAC del\n            host se desborde e impedir que el host se comunique dentro de la red.",
+        "correct": false
+      },
+      {
+        "text": "Varias respuestas ARP provocan que la tabla de direcciones MAC del switch incluya entradas que coinciden con\n            las direcciones MAC de los hosts que están conectados al puerto del switch pertinente.",
+        "correct": false
+      },
+      {
+        "text": "Los atacantes de la red podrían manipular las asignaciones de direcciones MAC e IP en\n            mensajes ARP con el objetivo de interceptar el tráfico de la red.",
+        "correct": true
+      },
+      {
+        "text": "La configuración manual de asociaciones ARP estáticas puede facilitar el envenenamiento ARP o la\n            suplantación de direcciones MAC.",
+        "correct": false
+      }
+    ],
+    "multi": 2,
+    "explanation": "Explique: Un gran número de mensajes de broadcast de ARP podría generar retrasos momentáneos en las comunicaciones de datos. Los atacantes de la red podrían manipular las asignaciones de direcciones MAC e IP en mensajes ARP con el objetivo de interceptar el tráfico de la red. Las solicitudes de ARP y las respuestas hacen que se creen entradas en la tabla ARP, no en la tabla de direcciones MAC. Los desbordamientos de la tabla ARP son muy poco probables. Configurar manualmente asociaciones ARP estáticas es una manera de impedir el envenenamiento ARP y la suplantación de direcciones MAC, no de facilitarlos. Las diversas respuestas ARP, cuyo resultado es la tabla de direcciones MAC del switch que contiene entradas que coinciden con las direcciones MAC de los nodos conectados y están asociadas al puerto del switch pertinente, son necesarias para las operaciones normales de reenvío de tramas del switch. No se trata de un problema de red causado por ARP.",
+    "images": []
+  },
+  {
+    "question": "31. ¿Qué término describe un campo en el encabezado de un paquete IPv4 que contiene un valor binario de 4\n            bits establecido en 0100?",
+    "options": [
+      {
+        "text": "versión",
+        "correct": true
+      },
+      {
+        "text": "TTL",
+        "correct": false
+      },
+      {
+        "text": "Protocolo",
+        "correct": false
+      },
+      {
+        "text": "Dirección IPv4 de origen",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: La dirección de gateway predeterminado permite que un switch reenvíe paquetes originados en ese switch a redes remotas. Una dirección de gateway predeterminado en un switch no proporciona routing de capa 3 para las PC que están conectadas a ese switch. Se puede acceder a un switch desde Telnet siempre y cuando el origen de la conexión Telnet esté en la red local.",
+    "images": []
+  },
+  {
+    "question": "32. ¿Qué propiedad de ARP permite a los hosts de una LAN enviar tráfico a redes remotas?",
+    "options": [
+      {
+        "text": "Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC de origen aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "Los host locales aprenden la dirección MAC del la puerta de enlace predeterminada.",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: La dirección de gateway predeterminado permite que un switch reenvíe paquetes originados en ese switch a redes remotas. Una dirección de gateway predeterminado en un switch no proporciona routing de capa 3 para las PC que están conectadas a ese switch. Se puede acceder a un switch desde Telnet siempre y cuando el origen de la conexión Telnet esté en la red local.",
+    "images": []
+  },
+  {
+    "question": "33. Observe la imagen. Un administrador de red está conectando un nuevo host a la LAN Tienda. El host\n            necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace\n            predeterminada de el nuevo host?",
+    "options": [
+      {
+        "text": "172.19.98.230",
+        "correct": true
+      },
+      {
+        "text": "10.98.99.254",
+        "correct": false
+      },
+      {
+        "text": "172.19.99.99",
+        "correct": false
+      },
+      {
+        "text": "172.19.98.1",
+        "correct": false
+      },
+      {
+        "text": "209.165.200.120",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: La dirección de gateway predeterminado permite que un switch reenvíe paquetes originados en ese switch a redes remotas. Una dirección de gateway predeterminado en un switch no proporciona routing de capa 3 para las PC que están conectadas a ese switch. Se puede acceder a un switch desde Telnet siempre y cuando el origen de la conexión Telnet esté en la red local.",
+    "images": []
+  },
+  {
+    "question": "34. Dentro de una red de producción, ¿cuál es el propósito de configurar un switch con una dirección de\n            gateway predeterminado?",
+    "options": [
+      {
+        "text": "Un switch debe tener un gateway predeterminado para que se pueda acceder a este por Telnet y SSH.",
+        "correct": false
+      },
+      {
+        "text": "Los hosts que están conectados al switch pueden utilizar la dirección de gateway predeterminado del switch\n            para reenviar paquetes a un destino remoto.",
+        "correct": false
+      },
+      {
+        "text": "La dirección de gateway predeterminado se utiliza para reenviar los paquetes\n            originados en el switch a las redes remotas.",
+        "correct": true
+      },
+      {
+        "text": "Proporciona una dirección de siguiente salto para todo el tráfico que fluye a través del switch.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: La dirección de gateway predeterminado permite que un switch reenvíe paquetes originados en ese switch a redes remotas. Una dirección de gateway predeterminado en un switch no proporciona routing de capa 3 para las PC que están conectadas a ese switch. Se puede acceder a un switch desde Telnet siempre y cuando el origen de la conexión Telnet esté en la red local.",
+    "images": []
+  },
+  {
+    "question": "35. ¿Cuál es una de las ventajas que ofrece el encabezado de IPv6 simplificado sobre el IPv4?",
+    "options": [
+      {
+        "text": "Encabezado de menor tamaño",
+        "correct": false
+      },
+      {
+        "text": "Pocos requisitos de procesamiento de checksums",
+        "correct": false
+      },
+      {
+        "text": "Manejo eficaz de paquetes",
+        "correct": true
+      },
+      {
+        "text": "Direcciones IP de origen y destino de menor tamaño",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El encabezado de IPv6 simplificado ofrece varias ventajas sobre el IPv4: · Mayor eficacia de routing para un buen rendimiento y una buena escalabilidad de velocidad de reenvío · Ningún requisito de procesamiento de checksums · Mecanismos de encabezado de extensión simplificados y más eficaces (en comparación con el campo Opciones de IPv4) · Un campo de identificador de flujo para procesamiento por flujo, sin necesidad de abrir el paquete interno de transporte para identificar los distintos flujos de tráfico",
+    "images": []
+  },
+  {
+    "question": "36. ¿Cuáles son las dos circunstancias en las que un switch satura una trama por todos los puertos,\n            excepto aquel por el que la recibió? Elija dos opciones.",
+    "options": [
+      {
+        "text": "La trama tiene la dirección de difusión como dirección de destino.",
+        "correct": true
+      },
+      {
+        "text": "La dirección de origen en la trama es una dirección de multidifusión.",
+        "correct": false
+      },
+      {
+        "text": "La dirección de origen en el encabezado de la trama es la dirección de difusión.",
+        "correct": false
+      },
+      {
+        "text": "La dirección de destino en la trama es una dirección de unidifusión conocida.",
+        "correct": false
+      },
+      {
+        "text": "El switch no conoce la dirección de destino.",
+        "correct": true
+      }
+    ],
+    "multi": 2,
+    "explanation": "Explique: Un switch satura una trama por todos los puertos, excepto aquel por el que la recibió, en dos circunstancias: si la trama tiene la dirección de difusión como dirección de destino o si el switch no conoce la dirección de destino.",
+    "images": []
+  },
+  {
+    "question": "37. ¿Cuál de las siguientes afirmaciones describe el tratamiento de las solicitudes de ARP en el enlace\n            local?",
+    "options": [
+      {
+        "text": "Las recibe y las procesa solamente el dispositivo objetivo.",
+        "correct": false
+      },
+      {
+        "text": "Las descartan todos los switches de la red local.",
+        "correct": false
+      },
+      {
+        "text": "Deben reenviarlas todos los routers de la red local.",
+        "correct": false
+      },
+      {
+        "text": "Las reciben y las procesan todos los dispositivos de la red local.",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: Una de las cuestiones negativas de las solicitudes de ARP es que se transmiten por difusión. Esto significa que todos los dispositivos del enlace local deben recibirlas y procesarlas.",
+    "images": []
+  },
+  {
+    "question": "38. Se ha pedido a un nuevo administrador de red que introduzca un banner en un dispositivo Cisco. ¿Cuál\n            es la forma más rápida en que un administrador de red podría probar si el banner está configurado\n            correctamente?",
+    "options": [
+      {
+        "text": "Reiniciar el dispositivo.",
+        "correct": false
+      },
+      {
+        "text": "Salir del modo de configuración global.",
+        "correct": false
+      },
+      {
+        "text": "Salgir del modo EXEC privilegiado y pulsar Enter .",
+        "correct": true
+      },
+      {
+        "text": "Escribir CTRL-Z en la solicitud de modo privilegiado.",
+        "correct": false
+      },
+      {
+        "text": "Apagar y encender el dispositivo.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: Mientras esté en modo privilegiado, como Router#, escriba exit , presione Enter y aparecerá el mensaje de banner. El ciclo de encendido de un dispositivo de red al que se ha emitido el comando banner motd también mostrará el mensaje de banner, pero esta no es una forma rápida de probar la configuración.",
+    "images": []
+  },
+  {
+    "question": "39. Consulte la ilustración. Un usuario en una PC ha transmitido correctamente paquetes a www.cisco.com.\n            ¿A qué dirección IP envia el PC del usuario sus datos fuera de la red local?",
+    "options": [
+      {
+        "text": "172.24.255.4",
+        "correct": false
+      },
+      {
+        "text": "172.24.1.22",
+        "correct": false
+      },
+      {
+        "text": "172.20.1.18",
+        "correct": false
+      },
+      {
+        "text": "172.20.0.254",
+        "correct": true
+      },
+      {
+        "text": "172.24.255.17",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: Cuando un host envía paquetes a un destino fuera de su red local, la dirección IP del primer salto encontrada es la puerta de enlace predeterminada.",
+    "images": [
+      {
+        "src": "https://examenredes.com/wp-content/uploads/2021/08/2021-09-10_162725.jpg",
+        "alt": "Módulos 8 - 10: Examen de comunicación entre redes Respuestas 36"
+      }
+    ]
+  },
+  {
+    "question": "40. ¿Cuáles son las dos funciones principales de un router? Elija dos opciones.",
+    "options": [
+      {
+        "text": "Selección de rutas",
+        "correct": true
+      },
+      {
+        "text": "Resolución de nombres de dominio",
+        "correct": false
+      },
+      {
+        "text": "Envío de paquetes",
+        "correct": true
+      },
+      {
+        "text": "Microsegmentación",
+        "correct": false
+      },
+      {
+        "text": "Control del flujo",
+        "correct": false
+      }
+    ],
+    "multi": 2,
+    "explanation": "Explique: El router acepta el paquete, accede a su tabla de enrutamiento para determinar la interfaz de salida apropiada según la dirección de destino. A continuación, el router reenvía el paquete fuera de esa interfaz.",
+    "images": []
+  },
+  {
+    "question": "41. ¿Qué término describe un campo en el encabezado del paquete IPv4 que contiene un valor binario de 4\n            bits establecido en 0100?",
+    "options": [
+      {
+        "text": "header checksum",
+        "correct": false
+      },
+      {
+        "text": "TTL",
+        "correct": false
+      },
+      {
+        "text": "versión",
+        "correct": true
+      },
+      {
+        "text": "Servicios diferenciados",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El valor del campo de tiempo de duración (TTL) del encabezado de IPv4 es el que se utiliza para limitar la vida útil de un paquete. El host emisor establece el valor inicial de TTL que se reduce en uno cada vez que un router procesa el paquete. Si el campo TTL llega a cero, el router descarta el paquete y envía a la dirección IP de origen un mensaje de tiempo superado del protocolo de mensajes de control de Internet (ICMP). El campo de servicios diferenciados (DS) se utiliza para determinar la prioridad de cada paquete. Los campos de número de secuencia y de número de acuse de recibo se encuentran en el encabezado TCP.",
+    "images": []
+  },
+  {
+    "question": "42. ¿Qué propiedad de ARP hace que las NIC que reciben una solicitud ARP pasen la parte de datos de la\n            trama Ethernet al proceso ARP?",
+    "options": [
+      {
+        "text": "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+        "correct": true
+      },
+      {
+        "text": "Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "Las entradas de una tabla ARP tienen una marca de tiempo y se purgan después de que expire el tiempo de\n            espera.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El valor del campo de tiempo de duración (TTL) del encabezado de IPv4 es el que se utiliza para limitar la vida útil de un paquete. El host emisor establece el valor inicial de TTL que se reduce en uno cada vez que un router procesa el paquete. Si el campo TTL llega a cero, el router descarta el paquete y envía a la dirección IP de origen un mensaje de tiempo superado del protocolo de mensajes de control de Internet (ICMP). El campo de servicios diferenciados (DS) se utiliza para determinar la prioridad de cada paquete. Los campos de número de secuencia y de número de acuse de recibo se encuentran en el encabezado TCP.",
+    "images": []
+  },
+  {
+    "question": "43. Observe la imagen. Un administrador de red está conectando un nuevo host a la LAN médica. El host\n            necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace\n            predeterminada de el nuevo host?",
+    "options": [
+      {
+        "text": "10.200.201.254",
+        "correct": false
+      },
+      {
+        "text": "192.168.201.1",
+        "correct": false
+      },
+      {
+        "text": "192.168.201.200",
+        "correct": true
+      },
+      {
+        "text": "192.168.200.80",
+        "correct": false
+      },
+      {
+        "text": "203.0.113.222",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El valor del campo de tiempo de duración (TTL) del encabezado de IPv4 es el que se utiliza para limitar la vida útil de un paquete. El host emisor establece el valor inicial de TTL que se reduce en uno cada vez que un router procesa el paquete. Si el campo TTL llega a cero, el router descarta el paquete y envía a la dirección IP de origen un mensaje de tiempo superado del protocolo de mensajes de control de Internet (ICMP). El campo de servicios diferenciados (DS) se utiliza para determinar la prioridad de cada paquete. Los campos de número de secuencia y de número de acuse de recibo se encuentran en el encabezado TCP.",
+    "images": []
+  },
+  {
+    "question": "44. ¿Cuál es el campo del encabezado de IPv4 que se utiliza para evitar que un paquete atraviese una red\n            incesantemente?",
+    "options": [
+      {
+        "text": "Número de secuencia",
+        "correct": false
+      },
+      {
+        "text": "Tiempo de duración",
+        "correct": true
+      },
+      {
+        "text": "Servicios diferenciados",
+        "correct": false
+      },
+      {
+        "text": "Número de acuse de recibo",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El valor del campo de tiempo de duración (TTL) del encabezado de IPv4 es el que se utiliza para limitar la vida útil de un paquete. El host emisor establece el valor inicial de TTL que se reduce en uno cada vez que un router procesa el paquete. Si el campo TTL llega a cero, el router descarta el paquete y envía a la dirección IP de origen un mensaje de tiempo superado del protocolo de mensajes de control de Internet (ICMP). El campo de servicios diferenciados (DS) se utiliza para determinar la prioridad de cada paquete. Los campos de número de secuencia y de número de acuse de recibo se encuentran en el encabezado TCP.",
+    "images": []
+  },
+  {
+    "question": "45. ¿Qué entrada de la tabla de routing tiene una dirección de siguiente salto asociada con una red de\n            destino?",
+    "options": [
+      {
+        "text": "Rutas locales",
+        "correct": false
+      },
+      {
+        "text": "Rutas remotas",
+        "correct": true
+      },
+      {
+        "text": "Rutas conectadas directamente",
+        "correct": false
+      },
+      {
+        "text": "Rutas de origen C y L",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: En la tabla de routing, las entradas de rutas remotas tienen una dirección IP de siguiente salto. Esta es la dirección IP de la interfaz de router del siguiente dispositivo que se utilizará para llegar a la red de destino. Las rutas locales y conectadas directamente no tienen un siguiente salto porque no se requiere atravesar otro router para llegar a ellas.",
+    "images": []
+  },
+  {
+    "question": "45. ¿Cómo aseguran los hosts que los paquetes se dirijan al destino de red correcto?",
+    "options": [
+      {
+        "text": "Envían un paquete de consulta al gateway predeterminado en el que preguntan por la ruta más adecuada.",
+        "correct": false
+      },
+      {
+        "text": "Buscan una ruta hacia la dirección de destino de red en su propia tabla de enrutamiento local y transmiten\n            esta información al gateway predeterminado.",
+        "correct": false
+      },
+      {
+        "text": "Siempre dirigen los paquetes al gateway predeterminado, que es responsable de la entrega de los paquetes.",
+        "correct": false
+      },
+      {
+        "text": "Deben mantener su propia tabla de enrutamiento local que contenga una ruta a la\n            interfaz loopback, una ruta de red local y una ruta predeterminada remota.",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: Los hosts deben mantener su propia tabla de enrutamiento local para asegurar que los paquetes de la capa de red se dirijan a la red de destino correcta. Por lo general, esta tabla local contiene una ruta hacia la interfaz loopback, una ruta hacia la red a la cual está conectado el host y una ruta predeterminada local, la cual representa la ruta que los paquetes deben seguir para llegar a todas las direcciones de red remotas.",
+    "images": []
+  },
+  {
+    "question": "47. Cuando se transportan datos de aplicaciones en tiempo real, como streaming audio y video, ¿qué campo\n            en el encabezado de IPv6 se puede utilizar para informar a los routers y los switches que deben mantener la\n            misma ruta para los paquetes en la misma conversación?",
+    "options": [
+      {
+        "text": "Identificador de flujo",
+        "correct": true
+      },
+      {
+        "text": "Siguiente encabezado",
+        "correct": false
+      },
+      {
+        "text": "Clase de tráfico",
+        "correct": false
+      },
+      {
+        "text": "Servicios diferenciados",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El campo Identificador de flujo del encabezado de IPv6 es un campo de 20 bits que proporciona un servicio especial para aplicaciones en tiempo real. Este campo se puede utilizar para indicar a los routers y switches que deben mantener la misma ruta para el flujo de paquetes, a fin de evitar que estos se reordenen.",
+    "images": []
+  },
+  {
+    "question": "48. Un técnico de red emite el comando arp -d * en una PC después de volver a configurar el router que\n            está conectado a la LAN. ¿Cuál es el resultado después de emitir este comando?",
+    "options": [
+      {
+        "text": "Se muestra el contenido actual de la caché ARP.",
+        "correct": false
+      },
+      {
+        "text": "Se sincroniza la caché ARP con la interfaz de router.",
+        "correct": false
+      },
+      {
+        "text": "Se muestra la información detallada de la caché ARP.",
+        "correct": false
+      },
+      {
+        "text": "Se borra la caché ARP.",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: Al emitir el comando arp –d * en una PC, se borra el contenido de la caché ARP. Esto resulta útil cuando un técnico de redes quiere asegurarse de que la caché contenga información actualizada.",
+    "images": []
+  },
+  {
+    "question": "49. Consulte la ilustración. En la ilustración, se muestra una pequeña red conmutada y el contenido de la\n            tabla de direcciones MAC del switch. La PC1 envió una trama dirigida a la PC3. ¿Qué hará el switch con la\n            trama?",
+    "options": [
+      {
+        "text": "El switch reenviará la trama a todos los puertos, excepto al puerto 4.",
+        "correct": true
+      },
+      {
+        "text": "El switch reenviará la trama a todos los puertos.",
+        "correct": false
+      },
+      {
+        "text": "El switch descartará la trama.",
+        "correct": false
+      },
+      {
+        "text": "El switch reenviará la trama solamente al puerto 2.",
+        "correct": false
+      },
+      {
+        "text": "El switch reenviará la trama solamente a los puertos 1 y 3.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: La dirección MAC de la PC3 no figura en la tabla MAC del switch. Dado que el switch no sabe dónde enviar la trama dirigida a la PC3, la reenvía a todos los puertos, excepto el puerto 4, que es el puerto de entrada.",
+    "images": [
+      {
+        "src": "https://examenredes.com/wp-content/uploads/2021/09/2021-09-19_092118.jpg",
+        "alt": "ITN (Version 7.00) - Examen de comunicación entre redes 21"
+      }
+    ]
+  },
+  {
+    "question": "50. ¿Qué término describe un campo en el encabezado de un paquete IPv4 utilizado para identificar el\n            protocolo de siguiente nivel?",
+    "options": [
+      {
+        "text": "Dirección IPv4 de origen",
+        "correct": false
+      },
+      {
+        "text": "Dirección IPv4 de destino",
+        "correct": false
+      },
+      {
+        "text": "TTL",
+        "correct": false
+      },
+      {
+        "text": "protocolo",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El comando transport input ssh cuando se introduce en el switch vty (líneas de terminal virtuales) cifrará todas las conexiones entrantes.",
+    "images": []
+  },
+  {
+    "question": "51. ¿Qué propiedad de ARP obliga a todas las NIC Ethernet a procesar una solicitud ARP?",
+    "options": [
+      {
+        "text": "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama\n            Ethernet.",
+        "correct": true
+      },
+      {
+        "text": "Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC de origen aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El comando transport input ssh cuando se introduce en el switch vty (líneas de terminal virtuales) cifrará todas las conexiones entrantes.",
+    "images": []
+  },
+  {
+    "question": "52. Observe la imagen. Un administrador de red está conectando un nuevo host a la LAN Payroll. El host\n            necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace\n            predeterminada de el nuevo host?",
+    "options": [
+      {
+        "text": "10.27.15.17",
+        "correct": false
+      },
+      {
+        "text": "203.0.113.39",
+        "correct": false
+      },
+      {
+        "text": "10.27.14.148",
+        "correct": true
+      },
+      {
+        "text": "10.14.15.254",
+        "correct": false
+      },
+      {
+        "text": "10.27.14.1",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El comando transport input ssh cuando se introduce en el switch vty (líneas de terminal virtuales) cifrará todas las conexiones entrantes.",
+    "images": []
+  },
+  {
+    "question": "53. ¿Qué sucede cuando se ingresa el comando transport input ssh en las líneas vty del switch?",
+    "options": [
+      {
+        "text": "El cliente SSH en el switch está habilitado.",
+        "correct": false
+      },
+      {
+        "text": "El switch requiere una combinación de nombre de usuario/contraseña para el acceso remoto.",
+        "correct": false
+      },
+      {
+        "text": "El switch requiere conexiones remotas a través de un software cliente propietario.",
+        "correct": false
+      },
+      {
+        "text": "La comunicación entre el switch y los usuarios remotos está cifrada.",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "Explique: El comando transport input ssh cuando se introduce en el switch vty (líneas de terminal virtuales) cifrará todas las conexiones entrantes.",
+    "images": []
+  },
+  {
+    "question": "54. ¿Qué término describe un campo en el encabezado del paquete IPv4 que contiene una dirección de\n            unidifusión, multidifusión o difusión?",
+    "options": [
+      {
+        "text": "header checksum",
+        "correct": false
+      },
+      {
+        "text": "Protocolo",
+        "correct": false
+      },
+      {
+        "text": "TTL",
+        "correct": false
+      },
+      {
+        "text": "dirección IPv4 de destino",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "55. ¿Qué propiedad de ARP causa una respuesta sólo a origen que envía una solicitud ARP?",
+    "options": [
+      {
+        "text": "Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.",
+        "correct": false
+      },
+      {
+        "text": "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC de origen aparece en el encabezado de la trama Ethernet.",
+        "correct": true
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "56. Observe la imagen. Un administrador de red está conectando un nuevo host a la LAN de servicio. El\n            host necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de\n            enlace predeterminada de el nuevo host?",
+    "options": [
+      {
+        "text": "192.168.166.46",
+        "correct": false
+      },
+      {
+        "text": "192.168.167.166",
+        "correct": true
+      },
+      {
+        "text": "10.166.167.254",
+        "correct": false
+      },
+      {
+        "text": "192.168.167.1",
+        "correct": false
+      },
+      {
+        "text": "198.51.100.189",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "57. ¿Qué término describe un campo en el encabezado de un paquete IPv4 utilizado para detectar daños en\n            el encabezado IPv4?",
+    "options": [
+      {
+        "text": "Dirección IPv4 de origen",
+        "correct": false
+      },
+      {
+        "text": "Protocolo",
+        "correct": false
+      },
+      {
+        "text": "header checksum",
+        "correct": true
+      },
+      {
+        "text": "TTL",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "58. Observe la imagen. Un administrador de red está conectando un nuevo host a Manager LAN. El host\n            necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace\n            predeterminada de el nuevo host?",
+    "options": [
+      {
+        "text": "10.118.62.196",
+        "correct": true
+      },
+      {
+        "text": "10.62.63.254",
+        "correct": false
+      },
+      {
+        "text": "10.118.63.65",
+        "correct": false
+      },
+      {
+        "text": "209.165.200.87",
+        "correct": false
+      },
+      {
+        "text": "10.118.62.1",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "59. ¿Qué término describe un campo en el encabezado de un paquete IPv4 que contiene un valor binario de\n            32 bits asociado a una interfaz en el dispositivo de envío?",
+    "options": [
+      {
+        "text": "Dirección IPv4 de origen",
+        "correct": true
+      },
+      {
+        "text": "Protocolo",
+        "correct": false
+      },
+      {
+        "text": "TTL",
+        "correct": false
+      },
+      {
+        "text": "header checksum",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "60. ¿Qué propiedad de ARP hace que las asignaciones de IP a MAC almacenadas en caché permanezcan más\n            tiempo en la memoria?",
+    "options": [
+      {
+        "text": "La tabla de direcciones Puerto a MAC de un switch tiene las mismas entradas que la tabla ARP del\n            switch.",
+        "correct": false
+      },
+      {
+        "text": "Las entradas de una tabla ARP tienen una marca de tiempo y se purgan después\n            de que expire el tiempo de espera.",
+        "correct": true
+      },
+      {
+        "text": "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "Una entrada de dirección IP a MAC estática se puede introducir manualmente en una tabla ARP.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "61. Refiérase a la exposición. Un administrador de red está conectando un nuevo host a la LAN del\n            Registrador. El host necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como\n            la puerta de enlace predeterminada de el nuevo host?",
+    "options": [
+      {
+        "text": "192.168.235.1\n                        192.168.235.234\n                        203.0.113.3\n                        192.168.234.114\n                        10.234.235.254",
+        "correct": false
+      },
+      {
+        "text": "192.168.235.1\n                        192.168.235.234\n                        203.0.113.3\n                        192.168.234.114\n                        10.234.235.254",
+        "correct": false
+      },
+      {
+        "text": "192.168.235.1",
+        "correct": false
+      },
+      {
+        "text": "192.168.235.234",
+        "correct": true
+      },
+      {
+        "text": "203.0.113.3",
+        "correct": false
+      },
+      {
+        "text": "192.168.234.114",
+        "correct": false
+      },
+      {
+        "text": "10.234.235.254",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "62. ¿Qué propiedad de ARP permite que las direcciones MAC de los servidores de uso frecuente se fijen en\n            la tabla ARP?",
+    "options": [
+      {
+        "text": "La tabla de direcciones Puerto a MAC de un switch tiene las mismas entradas que la tabla ARP\n                            del switch.\n                        Una entrada de dirección IP a MAC estática se puede introducir\n                            manualmente en una tabla ARP.\n                        Las entradas de una tabla ARP tienen una marca de tiempo y se purgan después de que expire\n                            el tiempo de espera.\n                        El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "La tabla de direcciones Puerto a MAC de un switch tiene las mismas entradas que la tabla ARP\n                            del switch.\n                        Una entrada de dirección IP a MAC estática se puede introducir\n                            manualmente en una tabla ARP.\n                        Las entradas de una tabla ARP tienen una marca de tiempo y se purgan después de que expire\n                            el tiempo de espera.\n                        El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "La tabla de direcciones Puerto a MAC de un switch tiene las mismas entradas que la tabla ARP\n                            del switch.",
+        "correct": false
+      },
+      {
+        "text": "Una entrada de dirección IP a MAC estática se puede introducir\n                            manualmente en una tabla ARP.",
+        "correct": true
+      },
+      {
+        "text": "Las entradas de una tabla ARP tienen una marca de tiempo y se purgan después de que expire\n                            el tiempo de espera.",
+        "correct": false
+      },
+      {
+        "text": "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "63. ¿Qué término describe un campo en el encabezado de un paquete IPv4 que contiene un valor binario de 8\n            bits utilizado para determinar la prioridad de cada paquete?",
+    "options": [
+      {
+        "text": "Servicios diferenciados\n                        Dirección IPv4 de origen\n                        Dirección IPv4 de destino\n                        TTL",
+        "correct": false
+      },
+      {
+        "text": "Servicios diferenciados\n                        Dirección IPv4 de origen\n                        Dirección IPv4 de destino\n                        TTL",
+        "correct": false
+      },
+      {
+        "text": "Servicios diferenciados",
+        "correct": true
+      },
+      {
+        "text": "Dirección IPv4 de origen",
+        "correct": false
+      },
+      {
+        "text": "Dirección IPv4 de destino",
+        "correct": false
+      },
+      {
+        "text": "TTL",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "64. Observe la imagen. Un administrador de red está conectando un nuevo host a la LAN del Registrador. El\n            host necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de\n            enlace predeterminada de el nuevo host?",
+    "options": [
+      {
+        "text": "192.168.225.223\n                        192.168.225.1\n                        10.224.225.254\n                        203.0.113.246\n                        192.168.224.103",
+        "correct": false
+      },
+      {
+        "text": "192.168.225.223\n                        192.168.225.1\n                        10.224.225.254\n                        203.0.113.246\n                        192.168.224.103",
+        "correct": false
+      },
+      {
+        "text": "192.168.225.223",
+        "correct": true
+      },
+      {
+        "text": "192.168.225.1",
+        "correct": false
+      },
+      {
+        "text": "10.224.225.254",
+        "correct": false
+      },
+      {
+        "text": "203.0.113.246",
+        "correct": false
+      },
+      {
+        "text": "192.168.224.103",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "65. ¿Qué propiedad de ARP hace que la solicitud inunde todos los puertos de un switch excepto el puerto\n            que recibe la solicitud ARP?",
+    "options": [
+      {
+        "text": "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el\n                            encabezado de la trama Ethernet.\n                        Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.\n                        La dirección MAC de origen aparece en el encabezado de la trama Ethernet.\n                        El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el\n                            encabezado de la trama Ethernet.\n                        Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.\n                        La dirección MAC de origen aparece en el encabezado de la trama Ethernet.\n                        El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC de destino FF-FF-FF-FF-FF-FF aparece en el\n                            encabezado de la trama Ethernet.",
+        "correct": true
+      },
+      {
+        "text": "Las respuestas ARP se transmiten en la red cuando un host recibe una solicitud ARP.",
+        "correct": false
+      },
+      {
+        "text": "La dirección MAC de origen aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      },
+      {
+        "text": "El campo de tipo 0x806 aparece en el encabezado de la trama Ethernet.",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "66. Observe la imagen. Un administrador de red está conectando un nuevo host a la LAN médica. El host\n            necesita comunicarse con redes remotas. Cual direccion IP debería ser configurada como la puerta de enlace\n            predeterminada de el nuevo host?",
+    "options": [
+      {
+        "text": "10.190.191.254\n                        192.168.190.70\n                        192.168.191.189\n                        198.51.100.213\n                        192.168.191.1",
+        "correct": false
+      },
+      {
+        "text": "10.190.191.254\n                        192.168.190.70\n                        192.168.191.189\n                        198.51.100.213\n                        192.168.191.1",
+        "correct": false
+      },
+      {
+        "text": "10.190.191.254",
+        "correct": false
+      },
+      {
+        "text": "192.168.190.70",
+        "correct": false
+      },
+      {
+        "text": "192.168.191.189",
+        "correct": true
+      },
+      {
+        "text": "198.51.100.213",
+        "correct": false
+      },
+      {
+        "text": "192.168.191.1",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  },
+  {
+    "question": "67. ¿Qué término describe un campo en el encabezado de un paquete IPv4 utilizado para limitar la duración\n            de un paquete?",
+    "options": [
+      {
+        "text": "protocolo",
+        "correct": false
+      },
+      {
+        "text": "Dirección IPv4 de origen",
+        "correct": false
+      },
+      {
+        "text": "TTL",
+        "correct": true
+      },
+      {
+        "text": "header checksum",
+        "correct": false
+      }
+    ],
+    "multi": 1,
+    "explanation": "",
+    "images": []
+  }
+]
